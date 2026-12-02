@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/finally-found-me.jpg" width="720" alt="Finally you found me. A cartoon character peeks out from behind a tree.">
+  <img src="./assets/welcome-to-my-place.jpg" width="720" alt="A cat beside a recycle bin, with the caption 'Welcome To My Place...'.">
 </p>
 
 # Hey, I'm Vinay
