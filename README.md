@@ -45,13 +45,13 @@ I'm a final-year Computer Science student working toward a software engineering 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinay1359&theme=github_dark" width="360" alt="Most committed languages across Vinay's repositories.">
 </p>
 
-## Time in the editor
+## Behind the commits
 
 <p align="center">
   <a href="https://wakatime.com/@vinay_21">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://wakatime-stats.gumbraise.com/?user=vinay_21&amp;theme=light">
-      <img src="https://wakatime-stats.gumbraise.com/?user=vinay_21&amp;theme=dark" width="720" alt="Daily editor time from Vinay's public WakaTime activity over the past year.">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/wakatime?username=vinay_21&amp;range=last_7_days&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true">
+      <img src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=vinay_21&amp;range=last_7_days&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true" width="495" alt="Weekly coding time by language from Vinay's public WakaTime activity over the last 7 days.">
     </picture>
   </a>
 </p>
