@@ -4,7 +4,7 @@
 
 # Hey, I'm Vinay
 
-Web apps, APIs, and machine learning.
+I'm a software developer based in Bengaluru. I build full-stack apps and data pipelines, and work with machine learning and retrieval systems.
 
 [![WakaTime](https://wakatime.com/badge/user/e3b45f54-7ba1-49cc-8aea-c45e710b697b.svg?style=flat-square)](https://wakatime.com/@e3b45f54-7ba1-49cc-8aea-c45e710b697b) ![Profile views](https://komarev.com/ghpvc/?username=vinay1359&color=64748b&style=flat-square)
 
@@ -13,7 +13,19 @@ Web apps, APIs, and machine learning.
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,nodejs,fastapi,postgres,docker,aws" height="44" alt="Core stack: TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, and AWS.">
+  <strong>Software</strong><br>
+  <img src="https://skillicons.dev/icons?i=ts,go,react,nextjs,fastapi,postgres,redis" height="40" alt="Software: TypeScript, Go, React, Next.js, FastAPI, PostgreSQL, and Redis.">
+</p>
+
+<p>
+  <strong>AI &amp; data</strong><br>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" height="40" alt="AI and data: Python, PyTorch, and TensorFlow."><br>
+  LightGBM · RAG · Hybrid retrieval
+</p>
+
+<p>
+  <strong>Infrastructure</strong><br>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,kafka" height="40" alt="Infrastructure: Docker, Kubernetes, AWS, Terraform, and Kafka.">
 </p>
 
 <p>C · C++ · Python · Go · TypeScript · JavaScript · SQL<br>HTML · CSS</p>
@@ -46,9 +58,13 @@ Web apps, APIs, and machine learning.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinay1359&theme=github_dark" width="360" alt="Most committed languages across Vinay's repositories.">
 </p>
 
-<details>
-<summary>Contribution skyline</summary>
+## Time in the editor
 
-![Contribution skyline](https://raw.githubusercontent.com/vinay1359/vinay1359/output/skyline.svg)
-
-</details>
+<p align="center">
+  <a href="https://wakatime.com/@vinay_21">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://wakatime-stats.gumbraise.com/?user=vinay_21&amp;theme=light">
+      <img src="https://wakatime-stats.gumbraise.com/?user=vinay_21&amp;theme=dark" width="720" alt="Daily editor time from Vinay's public WakaTime activity over the past year.">
+    </picture>
+  </a>
+</p>
