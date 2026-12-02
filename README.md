@@ -1,56 +1,67 @@
-![👋 Hi, my name is Vinay](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
-
-<div id="toc">
-  <ul align="center" style="list-style: none">
-      <h1>
-        👋 Hi, I'm Vinay
-      </h1>
-  </ul>
-</div>
-
-[![wakatime](https://wakatime.com/badge/user/e3b45f54-7ba1-49cc-8aea-c45e710b697b.svg?style=for-the-badge)](https://wakatime.com/@e3b45f54-7ba1-49cc-8aea-c45e710b697b)
-![Profile Views](https://komarev.com/ghpvc/?username=vinay1359&color=blue&style=for-the-badge)
-
-**<h3 align="left">About me</h3>**
-
-I build full-stack web applications using the MERN stack and Next.js, with a strong focus on clean architecture and scalable design. Alongside development, I’m actively learning DevOps and sharpening my problem solving skills through Data Structures & Algorithms.
-
-I have a growing interest in machine learning and neural networks, and I enjoy exploring how intelligent systems can be integrated into real-world applications. I like understanding not just how things work, but why they work.
-
-Always open to collaborating, learning, and growing with like minded people feel free to connect.
-
-</div>
-
- **<h3 align="left">Skills</h3>**
-
-<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;"><img src="https://skillicons.dev/icons?i=javascript" height="44" alt="JavaScript" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=typescript" height="44" alt="TypeScript" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=python" height="44" alt="Python" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=c" height="44" alt="C" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=cpp" height="44" alt="C++" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=nextjs" height="44" alt="Nextjs" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=react" height="44" alt="React" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=vite" height="44" alt="Vite" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=express" height="44" alt="Express" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=nodejs" height="44" alt="Node.js" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=fastapi" height="44" alt="FastAPI" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=mongodb" height="44" alt="MongoDB" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=sqlite" height="44" alt="SQLite" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=mysql" height="44" alt="MySQL" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=firebase" height="44" alt="Firebase" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=flutter" height="44" alt="Flutter" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=docker" height="44" alt="Docker" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=kubernetes" height="44" alt="Kubernetes" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=vscode" height="44" alt="VSCode" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=postman" height="44" alt="Postman" style="margin-right: 8px"> <img src="https://skillicons.dev/icons?i=supabase" height="44" alt="Supabase" style="margin-right: 8px"></div>
-
-
-**<h3 align="left">GitHub Stats</h3>**
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=vinay1359&theme=neon-palenight&hide_border=true&card_width=705">
-     </td>
-   </tr>
-  <tr>
-    <td>
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vinay1359&theme=2077">
-     </td>
-   </tr>
-</table><table>
-  <tr>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=vinay1359&theme=aura_dark"></td>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinay1359&theme=aura_dark"></td>
-  </tr>
-</table>
-
-**<h3 align="left"> Contribution </h3>**
-
-![ASCII Contribution City](https://raw.githubusercontent.com/vinay1359/vinay1359/output/skyline.svg)
-
-
-**<h3 align="center">Connect with me:</h3>** 
-<p align="center"><a href="https://www.linkedin.com/in/bvinay21" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="mailto:vinay1359b@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" style="margin-right: 4px"></a>
+<p align="center">
+  <a href="https://giphy.com/gifs/sololeveling-sungjinwoo-sungsuhofyp-LAoUIABCxPK16vcDl2">
+    <img src="https://media.giphy.com/media/LAoUIABCxPK16vcDl2/giphy.gif" width="720" alt="An armored character from Solo Leveling turns toward the viewer, red eyes glowing.">
+  </a>
+  <br>
+  <sub>Solo Leveling · <a href="https://giphy.com/gifs/sololeveling-sungjinwoo-sungsuhofyp-LAoUIABCxPK16vcDl2">GIF source on GIPHY</a></sub>
 </p>
+
+# Vinay.
+
+I build web apps and APIs, and work with machine learning.
+My public projects include a deepfake detector, a support-ticket triage tool, and real-time poll rooms.
+
+[LinkedIn](https://www.linkedin.com/in/bvinay21/) · [Email](mailto:vinay1359b@gmail.com)
+
+## Things I've built
+
+### [SnapSure](https://github.com/vinay1359/SnapSure)
+
+Upload an image and get a deepfake prediction from two pretrained classifiers.
+A Next.js frontend, a Flask API, and Docker and local Kubernetes setups.
+
+<sub>Next.js · Flask · PyTorch · Docker · Kubernetes</sub>
+
+### [Support Triage Agent](https://github.com/vinay1359/Support-Triage-Agent)
+
+A CLI tool that combines vector and keyword search over support docs to draft replies or flag tickets for escalation.
+It produces drafts, not automatic customer messages.
+
+<sub>Python · ChromaDB · Hybrid retrieval</sub>
+
+### [Pollbox](https://github.com/vinay1359/Poll-Room)
+
+Shareable poll rooms with live vote updates, QR codes, and optional expiry.
+Built with Next.js and Supabase, with optional Redis-backed rate limiting.
+
+<sub>TypeScript · Next.js · Supabase · Redis</sub>
+
+## What I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,nodejs,fastapi,postgres,docker,aws" height="44" alt="Core stack: TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, and AWS.">
+</p>
+
+C · C++ · Python · Go · TypeScript · JavaScript · SQL<br>
+HTML · CSS
+
+<details>
+<summary>The longer list</summary>
+
+| Area | Tools I've used |
+| :--- | :--- |
+| Frontend & desktop | React, Next.js, Vite, Tailwind CSS, shadcn/ui, TanStack Query, Electron |
+| Backend & APIs | Node.js, Express, FastAPI, Flask, GraphQL |
+| Databases & search | PostgreSQL, MongoDB, MySQL, SQLite, Redis, Supabase, Firebase, DynamoDB, ChromaDB |
+| Storage | Amazon S3, Cloudflare R2 |
+| Cloud & hosting | AWS, AWS Lambda, Google Cloud, Vercel, Railway, Render, RunPod |
+| Infrastructure & delivery | Docker, Kubernetes, Minikube, GitLab CI/CD, Jenkins, Terraform |
+| Messaging | RabbitMQ, Kafka |
+| Machine learning | PyTorch, TensorFlow, LightGBM |
+| Retrieval & automation | RAG, hybrid retrieval, n8n |
+
+</details>
+
+---
+
+Off-screen interests: Death Note, Solo Leveling, and Makoto Shinkai films.
