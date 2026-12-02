@@ -13,7 +13,7 @@ I'm a software developer based in Bengaluru. I build full-stack apps and data pi
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,go,react,nextjs,fastapi,postgres,redis,python,pytorch,tensorflow,docker,kubernetes,aws,terraform,kafka&amp;perline=15" width="100%" alt="TypeScript, Go, React, Next.js, FastAPI, PostgreSQL, Redis, Python, PyTorch, TensorFlow, Docker, Kubernetes, AWS, Terraform, and Kafka.">
+  <img src="./assets/stack.svg" width="100%" alt="C++, TypeScript, Go, React, Next.js, FastAPI, PostgreSQL, Redis, Python, PyTorch, TensorFlow, Docker, Kubernetes, AWS, Terraform, Kafka, RunPod, and n8n.">
 </p>
 
 <details>
