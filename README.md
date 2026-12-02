@@ -50,8 +50,8 @@ I'm a final-year Computer Science student working toward a software engineering 
 <p align="center">
   <a href="https://wakatime.com/@vinay_21">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/wakatime?username=vinay_21&amp;range=last_7_days&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true">
-      <img src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=vinay_21&amp;range=last_7_days&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true" width="495" alt="Weekly coding time by language from Vinay's public WakaTime activity over the last 7 days.">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/wakatime?username=e3b45f54-7ba1-49cc-8aea-c45e710b697b&amp;range=all_time&amp;layout=compact&amp;langs_count=8&amp;custom_title=All-time%20coding%20activity&amp;theme=default&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true">
+      <img src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=e3b45f54-7ba1-49cc-8aea-c45e710b697b&amp;range=all_time&amp;layout=compact&amp;langs_count=8&amp;custom_title=All-time%20coding%20activity&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true" width="495" alt="All-time coding activity: Vinay's eight most-used languages by time tracked in WakaTime.">
     </picture>
   </a>
 </p>
