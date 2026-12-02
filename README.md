@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/welcome-to-my-place.jpg" width="720" alt="A cat beside a recycle bin, with the caption 'Welcome To My Place...'.">
+  <img src="./assets/typing.gif" width="560" alt="Jim Carrey enthusiastically typing at a keyboard.">
 </p>
 
 # Hey, I'm Vinay
