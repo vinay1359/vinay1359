@@ -13,28 +13,15 @@ I'm a software developer based in Bengaluru. I build full-stack apps and data pi
 ## Stack
 
 <p>
-  <strong>Software</strong><br>
-  <img src="https://skillicons.dev/icons?i=ts,go,react,nextjs,fastapi,postgres,redis" height="40" alt="Software: TypeScript, Go, React, Next.js, FastAPI, PostgreSQL, and Redis.">
+  <img src="https://skillicons.dev/icons?i=ts,go,react,nextjs,fastapi,postgres,redis,python,pytorch,tensorflow,docker,kubernetes,aws,terraform,kafka&amp;perline=15" width="100%" alt="TypeScript, Go, React, Next.js, FastAPI, PostgreSQL, Redis, Python, PyTorch, TensorFlow, Docker, Kubernetes, AWS, Terraform, and Kafka.">
 </p>
-
-<p>
-  <strong>AI &amp; data</strong><br>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" height="40" alt="AI and data: Python, PyTorch, and TensorFlow."><br>
-  LightGBM · RAG · Hybrid retrieval
-</p>
-
-<p>
-  <strong>Infrastructure</strong><br>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,kafka" height="40" alt="Infrastructure: Docker, Kubernetes, AWS, Terraform, and Kafka.">
-</p>
-
-<p>C · C++ · Python · Go · TypeScript · JavaScript · SQL<br>HTML · CSS</p>
 
 <details>
-<summary>More tools I've used</summary>
+<summary>More tools</summary>
 
 | Area | Tools I've used |
 | :--- | :--- |
+| Languages | C, C++, Python, Go, TypeScript, JavaScript, SQL, HTML, CSS |
 | Frontend & desktop | React, Next.js, Vite, Tailwind CSS, shadcn/ui, TanStack Query, Electron |
 | Backend & APIs | Node.js, Express, FastAPI, Flask, GraphQL |
 | Databases & search | PostgreSQL, MongoDB, MySQL, SQLite, Redis, Supabase, Firebase, DynamoDB, ChromaDB |
