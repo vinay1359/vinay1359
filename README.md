@@ -44,14 +44,3 @@ I'm a final-year Computer Science student working toward a software engineering 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vinay1359&theme=github_dark" width="360" alt="Vinay's GitHub stars, commits, pull requests, issues, and contributed repositories.">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinay1359&theme=github_dark" width="360" alt="Most committed languages across Vinay's repositories.">
 </p>
-
-## Behind the commits
-
-<p align="center">
-  <a href="https://wakatime.com/@vinay_21">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/wakatime?username=e3b45f54-7ba1-49cc-8aea-c45e710b697b&amp;range=all_time&amp;layout=compact&amp;langs_count=8&amp;custom_title=All-time%20coding%20activity&amp;theme=default&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true">
-      <img src="https://github-readme-stats-fast.vercel.app/api/wakatime?username=e3b45f54-7ba1-49cc-8aea-c45e710b697b&amp;range=all_time&amp;layout=compact&amp;langs_count=8&amp;custom_title=All-time%20coding%20activity&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true" width="495" alt="All-time coding activity: Vinay's eight most-used languages by time tracked in WakaTime.">
-    </picture>
-  </a>
-</p>
