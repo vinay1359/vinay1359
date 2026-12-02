@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/typing.gif" width="560" alt="Jim Carrey enthusiastically typing at a keyboard.">
+  <img src="./assets/death-note.gif" width="500" alt="L from Death Note, deep in thought.">
 </p>
 
 # Hey, I'm Vinay
