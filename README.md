@@ -1,52 +1,25 @@
 <p align="center">
-  <a href="https://giphy.com/gifs/sololeveling-sungjinwoo-sungsuhofyp-LAoUIABCxPK16vcDl2">
-    <img src="https://media.giphy.com/media/LAoUIABCxPK16vcDl2/giphy.gif" width="720" alt="An armored character from Solo Leveling turns toward the viewer, red eyes glowing.">
-  </a>
-  <br>
-  <sub>Solo Leveling · <a href="https://giphy.com/gifs/sololeveling-sungjinwoo-sungsuhofyp-LAoUIABCxPK16vcDl2">GIF source on GIPHY</a></sub>
+  <img src="./assets/finally-found-me.jpg" width="720" alt="Finally you found me. A cartoon character peeks out from behind a tree.">
 </p>
 
-# Vinay.
+# Hey, I'm Vinay
 
-I build web apps and APIs, and work with machine learning.
-My public projects include a deepfake detector, a support-ticket triage tool, and real-time poll rooms.
+Web apps, APIs, and machine learning.
+
+[![WakaTime](https://wakatime.com/badge/user/e3b45f54-7ba1-49cc-8aea-c45e710b697b.svg?style=flat-square)](https://wakatime.com/@e3b45f54-7ba1-49cc-8aea-c45e710b697b) ![Profile views](https://komarev.com/ghpvc/?username=vinay1359&color=64748b&style=flat-square)
 
 [LinkedIn](https://www.linkedin.com/in/bvinay21/) · [Email](mailto:vinay1359b@gmail.com)
 
-## Things I've built
-
-### [SnapSure](https://github.com/vinay1359/SnapSure)
-
-Upload an image and get a deepfake prediction from two pretrained classifiers.
-A Next.js frontend, a Flask API, and Docker and local Kubernetes setups.
-
-<sub>Next.js · Flask · PyTorch · Docker · Kubernetes</sub>
-
-### [Support Triage Agent](https://github.com/vinay1359/Support-Triage-Agent)
-
-A CLI tool that combines vector and keyword search over support docs to draft replies or flag tickets for escalation.
-It produces drafts, not automatic customer messages.
-
-<sub>Python · ChromaDB · Hybrid retrieval</sub>
-
-### [Pollbox](https://github.com/vinay1359/Poll-Room)
-
-Shareable poll rooms with live vote updates, QR codes, and optional expiry.
-Built with Next.js and Supabase, with optional Redis-backed rate limiting.
-
-<sub>TypeScript · Next.js · Supabase · Redis</sub>
-
-## What I work with
+## Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,python,react,nextjs,nodejs,fastapi,postgres,docker,aws" height="44" alt="Core stack: TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, and AWS.">
 </p>
 
-C · C++ · Python · Go · TypeScript · JavaScript · SQL<br>
-HTML · CSS
+<p>C · C++ · Python · Go · TypeScript · JavaScript · SQL<br>HTML · CSS</p>
 
 <details>
-<summary>The longer list</summary>
+<summary>More tools I've used</summary>
 
 | Area | Tools I've used |
 | :--- | :--- |
@@ -62,6 +35,20 @@ HTML · CSS
 
 </details>
 
----
+## GitHub activity
 
-Off-screen interests: Death Note, Solo Leveling, and Makoto Shinkai films.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vinay1359&theme=github-dark-blue&hide_border=true&disable_animations=true" width="720" alt="Vinay's total contributions, current streak, and longest streak.">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vinay1359&theme=github_dark" width="360" alt="Vinay's GitHub stars, commits, pull requests, issues, and contributed repositories.">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vinay1359&theme=github_dark" width="360" alt="Most committed languages across Vinay's repositories.">
+</p>
+
+<details>
+<summary>Contribution skyline</summary>
+
+![Contribution skyline](https://raw.githubusercontent.com/vinay1359/vinay1359/output/skyline.svg)
+
+</details>
