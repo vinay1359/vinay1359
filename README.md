@@ -4,7 +4,7 @@
 
 # Hey, I'm Vinay
 
-I'm a software developer based in Bengaluru. I build full-stack apps and data pipelines, and work with machine learning and retrieval systems.
+I'm a final-year Computer Science student working toward a software engineering role. I enjoy building backends and exploring DevOps, machine learning, and AI agents.
 
 [![WakaTime](https://wakatime.com/badge/user/e3b45f54-7ba1-49cc-8aea-c45e710b697b.svg?style=flat-square)](https://wakatime.com/@e3b45f54-7ba1-49cc-8aea-c45e710b697b) ![Profile views](https://komarev.com/ghpvc/?username=vinay1359&color=64748b&style=flat-square)
 
