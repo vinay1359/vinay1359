@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/death-note.gif" width="500" alt="L from Death Note, deep in thought.">
+  <img src="./assets/miles-morales-banner.jpg" width="100%" alt="Miles Morales swinging across a blue city skyline.">
 </p>
 
 # Hey, I'm Vinay
